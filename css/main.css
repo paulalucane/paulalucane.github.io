@@ -276,13 +276,18 @@ footer {
   justify-content: center;
 }
 #proj-logo-loveandcr,
-#proj-logo-paulalucane {
+#proj-logo-paulalucane,
+#proj-logo-nara {
   margin-top: auto;
   margin-bottom: auto;
 }
 #proj-logo-paulalucane,
 #proj-logo-thebeatles {
   padding: 2%;
+}
+#proj-logo-nara {
+  padding: 4%;
+  padding-bottom: 6%;
 }
 /*hover for project images*/
 .proj-section img {
@@ -438,12 +443,12 @@ h3,
   padding-left: 10vw;
   padding-right: 10vw;
 }
-.lillyblooms-logo {
+/* .lillyblooms-logo {
   padding: 10px;
 }
 #lillyblooms-logo-text {
   padding: 40px;
-}
+} */
 .extra-space-div {
   height: 50px;
 }
